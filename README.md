@@ -1,15 +1,15 @@
-![wuliao796 · 嵌入式与机器人](banner.svg)
+![wuliao796 · Embedded Systems & Robotics](banner.svg)
 
-## 你好，我是 wuliao796 👋
+我是 **wuliao796**，一名喜欢嵌入式和机器人的大学生。
 
-我是一名大二学生，正在学嵌入式和机器人。我想弄明白，一辆小车怎么知道自己在哪儿、怎么选路，又怎么把每一步走准。
+我喜欢追着一个小问题做项目。比如，地图上最短的路，放到一辆需要减速转弯的小车上，还会是最快的吗？
 
-我把这些问题拆成小实验，放进 [项目练习册](https://github.com/wuliao796/project-lab)。偶尔也会试试其他方向，做些自己用得上的小工具。
+## Switchback　·　路径规划可视化
 
-### 01　小车寻路实验
+在下面这张地图里，每走一格要 1 秒，每转一次弯要 2 秒。青色路线多走 4 格，却少拐了 5 个弯，**早到 6 秒**。
 
-给小车摆两堵墙，它最少要走多少步才能到终点？点格子改变地图，看看它会怎么绕路。
+[![Switchback 动态演示，点击亲自调整地图和转弯时间](https://raw.githubusercontent.com/wuliao796/project-lab/main/switchback.gif)](https://wuliao796.github.io/project-lab/01-grid/)
 
-**[打开实验 ↗](https://wuliao796.github.io/project-lab/01-grid/)**　 · 　[看寻路代码](https://github.com/wuliao796/project-lab/blob/main/docs/01-grid/path.js)　 · 　[一起动手改](https://github.com/wuliao796/project-lab#练习建议)
+**[在线体验 ↗](https://wuliao796.github.io/project-lab/01-grid/)**　 · 　[算法源码](https://github.com/wuliao796/project-lab/blob/main/docs/01-grid/path.js)　 · 　[项目仓库](https://github.com/wuliao796/project-lab)
 
-接下来想试试给转弯加上时间成本。多走两步、少拐几个弯，会不会反而更快？
+试试把转弯耗时调到 0，再慢慢往上拖。你会看到青色路线什么时候开始绕远。
