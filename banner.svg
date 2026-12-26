@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250">
+<title>wuliao796 · Robotics and Embedded Systems</title>
+<defs>
+ <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.4" fill="#355162"/></pattern>
+ <g id="wheel" fill="#0c1926" stroke="#6e94a5" stroke-width="3">
+ <rect width="23" height="45" rx="7"/><path d="M4 10h15M4 18h15M4 26h15M4 34h15"/></g>
+</defs>
+<rect width="1000" height="250" rx="20" fill="#0c1926"/>
+<rect width="1000" height="250" rx="20" fill="url(#dots)"/>
+<g font-family="Consolas,monospace" font-weight="bold">
+<text x="55" y="65" font-size="17" fill="#61e5cd" letter-spacing="3">● SYSTEM ONLINE</text>
+<text x="49" y="151" font-size="82" fill="#f8f5e9" letter-spacing="-4">wuliao796<tspan fill="#ffb469">_</tspan></text>
+<text x="55" y="201" font-size="19" fill="#b3c9d8" letter-spacing="2">EMBEDDED SYSTEMS  /  ROBOTICS</text>
+</g>
+<path d="M540 204H636V84H756V156H924V60" fill="none" stroke="#61e5cd" stroke-dasharray="8 8" stroke-width="4"/>
+<circle cx="540" cy="204" r="8" fill="#61e5cd"/>
+<g stroke="#ffb469" stroke-width="3" fill="none"><circle cx="924" cy="60" r="20"/><circle cx="924" cy="60" r="7" fill="#ffb469"/></g>
+<g transform="translate(824 154) rotate(72)">
+<use href="#wheel" x="-64" y="-58"/><use href="#wheel" x="41" y="-58"/><use href="#wheel" x="-64" y="13"/><use href="#wheel" x="41" y="13"/>
+<rect x="-44" y="-70" width="88" height="140" rx="16" fill="#163d46" stroke="#61e5cd" stroke-width="4"/>
+<path d="M-30 -50H30M-24 -50V-20L-8 -4M24 -50V-20L8 -4M-12 10V40H-28M12 10V40H28" fill="none" stroke="#61e5cd" stroke-width="3"/>
+<rect x="-23" y="-23" width="46" height="46" rx="7" fill="#0c1926" stroke="#f8f5e9" stroke-width="3"/>
+<path d="M-11 7L0 -8L11 7" fill="none" stroke="#ffb469" stroke-width="5"/>
+<g fill="#ffb469"><circle cx="-24" cy="-53" r="8"/><circle cx="24" cy="-53" r="8"/><rect x="-21" y="52" width="42" height="5" rx="2"/></g></g>
+</svg>
