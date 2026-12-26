@@ -1,6 +1,16 @@
 ![wuliao796 · Embedded Systems & Robotics](banner.svg)
 
-我是 **wuliao796**，一名喜欢嵌入式和机器人的大学生。我喜欢把好奇的问题做成能上手玩的实验。
+我是 **wuliao796**，一名喜欢嵌入式和机器人的大学生。我在这里做调车时用得上的工具，也把有意思的问题做成交互实验。
+
+## RoboTrace　·　机器人日志回放
+
+**电机停了，还是数据断了？**　[▶ 打开模拟日志](https://wuliao796.github.io/robotrace/)
+
+把转速、电流、角度和采样间隔放在同一条时间轴上。试试点开 **4.870 秒** 这条记录，看看 05 号电机的日志空了 120 毫秒时，06 号有没有继续回传。
+
+[![RoboTrace 双电机模拟数据回放](https://raw.githubusercontent.com/wuliao796/robotrace/main/preview.png)](https://wuliao796.github.io/robotrace/)
+
+支持导入 CSV 和原始 CAN 日志，数据在浏览器本地处理。　[项目源码](https://github.com/wuliao796/robotrace)　·　[日志格式](https://github.com/wuliao796/robotrace#导入自己的日志)
 
 ## Switchback　·　路径规划可视化
 
