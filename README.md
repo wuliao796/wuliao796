@@ -12,6 +12,14 @@
 
 支持导入 CSV 和原始 CAN 日志，数据在浏览器本地处理。　[项目源码](https://github.com/wuliao796/robotrace)　·　[日志格式](https://github.com/wuliao796/robotrace#导入自己的日志)
 
+## F407 Firmware Tools　·　嵌入式离线排查
+
+**串口显示丢了 12 条日志，这次调车丢了几条？**　[查看模拟日志](https://github.com/wuliao796/f407-firmware-tools/blob/main/example.txt)
+
+第 5 行的累计值是 10，第 11 行变成 12，这段记录里新增了 2 条。我给 STM32F407 搬运车写的工具可以标出计数变化和 CAN 异常的位置，还能在工程副本里查函数引用、用 Keil 重新编译。
+
+[项目源码与使用说明](https://github.com/wuliao796/f407-firmware-tools)　·　[下载 ZIP](https://github.com/wuliao796/f407-firmware-tools/archive/refs/heads/main.zip)
+
 ## Switchback　·　路径规划可视化
 
 **少走 4 步，怎么还晚到 6 秒？**　[▶ 打开实验，跑一场](https://wuliao796.github.io/project-lab/01-grid/)
