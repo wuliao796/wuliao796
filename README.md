@@ -1,6 +1,6 @@
 ![wuliao796 · Embedded Systems & Robotics](banner.svg)
 
-我是 **wuliao796**，一名喜欢嵌入式和机器人的大学生。我在这里做调车时用得上的工具，也把有意思的问题做成交互实验。
+我在这里做调车时用得上的工具，也把有意思的问题做成交互实验。
 
 ## RoboTrace　·　机器人日志回放
 
